@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html>
+	<head><title>BBG is the best </title></head>
+	<body><h1>Hii</h1></body>
+</html>
